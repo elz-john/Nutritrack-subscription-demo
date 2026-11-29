@@ -1,0 +1,226 @@
+{
+  "foods": [
+    {
+      "id": 1,
+      "name": "Oats",
+      "category": "Grains",
+      "serving": "1 cup cooked",
+      "calories": 154,
+      "protein": 6,
+      "carbs": 27,
+      "fat": 3
+    },
+    {
+      "id": 2,
+      "name": "Boiled egg",
+      "category": "Protein",
+      "serving": "1 large",
+      "calories": 78,
+      "protein": 6,
+      "carbs": 1,
+      "fat": 5
+    },
+    {
+      "id": 3,
+      "name": "Banana",
+      "category": "Fruit",
+      "serving": "1 medium",
+      "calories": 105,
+      "protein": 1,
+      "carbs": 27,
+      "fat": 0
+    },
+    {
+      "id": 4,
+      "name": "Cooked rice",
+      "category": "Grains",
+      "serving": "1 cup",
+      "calories": 205,
+      "protein": 4,
+      "carbs": 45,
+      "fat": 0
+    },
+    {
+      "id": 5,
+      "name": "Chicken breast",
+      "category": "Protein",
+      "serving": "100 g",
+      "calories": 165,
+      "protein": 31,
+      "carbs": 0,
+      "fat": 4
+    },
+    {
+      "id": 6,
+      "name": "Apple",
+      "category": "Fruit",
+      "serving": "1 medium",
+      "calories": 95,
+      "protein": 0,
+      "carbs": 25,
+      "fat": 0
+    }
+  ],
+  "mealPlans": [
+    {
+      "id": 1,
+      "name": "Balanced starter day",
+      "goal": "Maintenance",
+      "description": "A simple balanced sample day with grains, fruit and protein.",
+      "breakfast": "Oats and banana",
+      "lunch": "Rice and chicken",
+      "dinner": "Vegetables and eggs",
+      "targetCalories": 1800
+    },
+    {
+      "id": 2,
+      "name": "High protein sample",
+      "goal": "Muscle support",
+      "description": "A sample plan emphasizing protein-rich foods.",
+      "breakfast": "Boiled eggs and fruit",
+      "lunch": "Chicken with rice",
+      "dinner": "Dal, vegetables and curd",
+      "targetCalories": 2000
+    }
+  ],
+  "entries": [
+    {
+      "id": 1,
+      "date": "2026-11-28",
+      "meal": "Breakfast",
+      "foodName": "Oats",
+      "quantity": 1,
+      "calories": 154,
+      "protein": 6,
+      "carbs": 27,
+      "fat": 3
+    },
+    {
+      "id": 2,
+      "date": "2026-11-28",
+      "meal": "Breakfast",
+      "foodName": "Banana",
+      "quantity": 1,
+      "calories": 105,
+      "protein": 1,
+      "carbs": 27,
+      "fat": 0
+    },
+    {
+      "date": "2026-11-28",
+      "meal": "Breakfast",
+      "foodName": "Oats",
+      "quantity": 1,
+      "calories": 154,
+      "protein": 6,
+      "carbs": 27,
+      "fat": 3,
+      "id": 3
+    },
+    {
+      "date": "2026-11-28",
+      "meal": "Breakfast",
+      "foodName": "Oats",
+      "quantity": 1,
+      "calories": 154,
+      "protein": 6,
+      "carbs": 27,
+      "fat": 3,
+      "id": 4
+    },
+    {
+      "date": "2026-11-28",
+      "meal": "Breakfast",
+      "foodName": "Oats",
+      "quantity": 1,
+      "calories": 154,
+      "protein": 6,
+      "carbs": 27,
+      "fat": 3,
+      "id": 5
+    },
+    {
+      "date": "2026-11-28",
+      "meal": "Breakfast",
+      "foodName": "Oats",
+      "quantity": 1,
+      "calories": 154,
+      "protein": 6,
+      "carbs": 27,
+      "fat": 3,
+      "id": 6
+    },
+    {
+      "date": "2026-11-28",
+      "meal": "Breakfast",
+      "foodName": "Oats",
+      "quantity": 1,
+      "calories": 154,
+      "protein": 6,
+      "carbs": 27,
+      "fat": 3,
+      "id": 7
+    },
+    {
+      "date": "2026-11-28",
+      "meal": "Breakfast",
+      "foodName": "Oats",
+      "quantity": 1,
+      "calories": 154,
+      "protein": 6,
+      "carbs": 27,
+      "fat": 3,
+      "id": 8
+    },
+    {
+      "date": "2026-11-28",
+      "meal": "Breakfast",
+      "foodName": "Oats",
+      "quantity": 1,
+      "calories": 154,
+      "protein": 6,
+      "carbs": 27,
+      "fat": 3,
+      "id": 9
+    },
+    {
+      "date": "2026-11-28",
+      "meal": "Breakfast",
+      "foodName": "Oats",
+      "quantity": 1,
+      "calories": 154,
+      "protein": 6,
+      "carbs": 27,
+      "fat": 3,
+      "id": 10
+    },
+    {
+      "date": "2026-11-28",
+      "meal": "Breakfast",
+      "foodName": "Oats",
+      "quantity": 1,
+      "calories": 154,
+      "protein": 6,
+      "carbs": 27,
+      "fat": 3,
+      "id": 11
+    },
+    {
+      "date": "2026-11-28",
+      "meal": "Breakfast",
+      "foodName": "Oats",
+      "quantity": 1,
+      "calories": 154,
+      "protein": 6,
+      "carbs": 27,
+      "fat": 3,
+      "id": 12
+    }
+  ],
+  "settings": [
+    {
+      "id": 1,
+      "dailyCalorieGoal": 2000
+    }
+  ]
+}
