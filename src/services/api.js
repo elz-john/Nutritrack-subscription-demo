@@ -1,5 +1,5 @@
 // Base URL of the JSON Server backend.
-const API_URL = 'http://localhost:5000';
+const API_URL = 'http://localhost:3001';
 
 // Common helper for sending HTTP requests and handling errors.
 async function request(endpoint, options = {}) {
