@@ -215,6 +215,17 @@
       "carbs": 27,
       "fat": 3,
       "id": 12
+    },
+    {
+      "date": "2026-11-30",
+      "meal": "Breakfast",
+      "foodName": "Oats",
+      "quantity": 1,
+      "calories": 154,
+      "protein": 6,
+      "carbs": 27,
+      "fat": 3,
+      "id": 13
     }
   ],
   "settings": [
