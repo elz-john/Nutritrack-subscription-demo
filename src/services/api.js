@@ -1,5 +1,5 @@
 // Base URL of the JSON Server backend.
-https://nutritrack-subscription-demo.onrender.com
+const API_URL = "https://nutritrack-subscription-demo.onrender.com";
 
 // Common helper for sending HTTP requests and handling errors.
 async function request(endpoint, options = {}) {
